@@ -64,9 +64,6 @@ export default function Menu2({dropdownId}) {
                             <a href="/actividades/aerobic" className="block px-4 py-2 lg:py-4 hover:bg-light hover:rounded-2xl hover:text-primary">Aerobic</a>
                         </li>
                         <li>
-                            <a href="/actividades/aerobox" className="block px-4 py-2 lg:py-4 hover:bg-light hover:rounded-2xl hover:text-primary">Aerobox</a>
-                        </li>
-                        <li>
                             <a href="/actividades/camping" className="block px-4 py-2 lg:py-4 hover:bg-light hover:rounded-2xl hover:text-primary">Camping</a>
                         </li>
                         <li>
